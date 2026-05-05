@@ -1,0 +1,34 @@
+{
+  "categories": {
+    "document": {
+      "name": "Document Creation",
+      "description": "Writing, editing, and content generation tasks",
+      "icon": "📝",
+      "keywords": ["write", "draft", "edit", "rewrite", "create", "generate content", "blog", "article", "post", "email", "letter", "memo", "report", "summary", "newsletter", "copy", "script", "narrative", "story"]
+    },
+    "analysis": {
+      "name": "Analysis & Reporting",
+      "description": "Data analysis, research, and insight generation",
+      "icon": "📊",
+      "keywords": ["analyze", "analysis", "research", "evaluate", "assess", "review", "examine", "investigate", "study", "compare", "contrast", "data", "insight", "finding", "recommendation", "metric", "kpi", "trend"]
+    },
+    "code": {
+      "name": "Code & Technical",
+      "description": "Programming, scripting, and technical tasks",
+      "icon": "💻",
+      "keywords": ["code", "programming", "script", "function", "class", "api", "python", "javascript", "java", "sql", "html", "css", "debug", "implement", "algorithm", "database", "query", "build", "software"]
+    },
+    "research": {
+      "name": "Research & Information",
+      "description": "Information gathering and summarization",
+      "icon": "🔍",
+      "keywords": ["research", "find", "lookup", "search", "gather", "collect", "information", "background", "overview", "summary of", "learn about", "explore", "discover", "investigate"]
+    },
+    "communication": {
+      "name": "Communication",
+      "description": "Presentations, proposals, and messaging",
+      "icon": "🎤",
+      "keywords": ["presentation", "slide", "deck", "pitch", "proposal", "talk", "speech", "script", "talking points", "meeting", "agenda", "stakeholder", "update", "briefing"]
+    }
+  }
+}
